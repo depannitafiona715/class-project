@@ -1,0 +1,75 @@
+a = [1, 2, 3, 4, 5] # create a list
+
+b = [1, 2, 3, 4, 5] # create another list with same valuse
+
+c = a # c points to the SAME  list as a
+
+
+print(a is c) # True - same object!
+
+print(a is b) # False - different objects
+
+print(a is not c) # False
+
+print(a is not b) # True
+
+print(a in c) # Checking if list a is in c
+
+print(a not in b) # Checking if list a is Not in b
+
+print(a in c) # True - because c IS a
+
+print(a not in  b) # True - a is not inside b
+
+# Checking for a word in a sentence
+sentence = 'Hello World' 
+print('Hello' in sentence)        # True
+
+# Checking for an item in a player's inventory'
+inventory = ['sword', 'shield', 'potion']
+print('key' in inventory)        #False
+print('shield' not in inventory)        #False
+
+a = 10
+
+b = -10
+
+ # a print bitwise right shift operator
+
+print("a >> 1 =", a >> 1)
+print("b >> 1 =", b >> 1)
+
+a = 5
+
+b = -10
+
+#  print bitwise left shift operator
+
+print("a << 1 =", a << 1)
+
+print("a << 1 =", a << 1)
+
+
+mark1=int(input("mark1: "))
+mark2=int(input("mark2: "))
+mark3=int(input("mark3: "))
+sum=mark1+mark2+mark3
+avg=sum/3
+if avg>=90 and avg<=100:
+    print("A+")
+elif avg>=80 and avg<80:
+    print("A")
+elif avg>=70 and avg<70:
+    print("A-")
+elif avg>=60 and avg<60:
+    print("B")
+elif avg>=50 and avg<50:
+    print("B-")
+elif avg>=40 and avg<40:
+    print("C")
+else:
+    print("F")
+    
+    
+
+
